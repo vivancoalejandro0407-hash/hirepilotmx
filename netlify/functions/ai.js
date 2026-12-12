@@ -2,6 +2,8 @@ const Anthropic = require("@anthropic-ai/sdk");
 
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
 
+const MODEL = "claude-sonnet-5-5";
+
 exports.handler = async function (event) {
   if (event.httpMethod !== "POST") {
     return { statusCode: 405, body: "Method Not Allowed" };
@@ -10,14 +12,22 @@ exports.handler = async function (event) {
   try {
     const body = JSON.parse(event.body);
 
-    // Detectar tipo de llamada para limitar tokens
-    // CV generation = heavy (1500), everything else = light (1000)
     const prompt = body.prompt || "";
-    const isCV = prompt.includes("Reescribe este CV") || 
-                 prompt.includes("CV A REESCRIBIR") ||
-                 prompt.includes("CV BASE") ||
-                 prompt.includes("Devuelve SOLO el CV");
-    const maxTokens = isCV ? 1500 : 1000;
+    if (!prompt && !body.pdf) {
+      return {
+        statusCode: 400,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ error: "Falta el prompt" }),
+      };
+    }
+
+    // CV generation = heavy (2000), everything else (diagnóstico) = 1500
+    const isCV =
+      prompt.includes("Reescribe este CV") ||
+      prompt.includes("CV A REESCRIBIR") ||
+      prompt.includes("CV BASE") ||
+      prompt.includes("Devuelve SOLO el CV");
+    const maxTokens = isCV ? 2000 : 1500;
 
     let messages;
 
@@ -36,17 +46,17 @@ exports.handler = async function (event) {
             },
             {
               type: "text",
-              text: body.prompt,
+              text: prompt,
             },
           ],
         },
       ];
     } else {
-      messages = [{ role: "user", content: body.prompt }];
+      messages = [{ role: "user", content: prompt }];
     }
 
     const response = await client.messages.create({
-      model: "claude-sonnet-4-20250514",
+      model: MODEL,
       max_tokens: maxTokens,
       system:
         body.system ||
