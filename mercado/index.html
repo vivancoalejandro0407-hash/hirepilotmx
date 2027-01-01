@@ -4,43 +4,93 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Mercado oculto · HirePilot MX</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0d1f3c;--n2:#1b3357;--ink:#1f2937;--mid:#4b5563;--line:#d5d9e0;--soft:#f2f3f5;--g:#2e8b57;--y:#e2a90b;--r:#b3392f}
+:root{--navy:#0a1a33;--n2:#13294b;--n3:#27466f;--ink:#262b36;--mid:#525a69;--line:#d9dde4;--paper:#f6f7f9;--g:#2e8b57;--y:#d9a10a;--r:#b3392f;--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p{margin:0}h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.05;text-wrap:balance}
-h1{font-size:clamp(34px,5.4vw,56px)}h2{font-size:clamp(28px,3.6vw,38px);color:var(--navy)}h3{font-size:17px;color:var(--navy)}
-.w{max-width:1180px;margin:auto;padding:0 max(16px,3vw)}
-button,.b{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 18px;border-radius:5px;border:1px solid var(--navy);background:var(--navy);color:#fff;font:600 15px/1.25 "DM Sans",system-ui,sans-serif;cursor:pointer;text-decoration:none;text-align:center}
-button:disabled{opacity:.55;cursor:default}.o{background:#fff;color:var(--navy)}
-label{display:block;font-size:14px;font-weight:700;color:var(--navy)}input,select,textarea{width:100%;min-height:46px;margin-top:6px;padding:10px 12px;border:1px solid #8a919d;border-radius:5px;background:#fff;color:var(--ink);font:16px/1.4 "DM Sans",system-ui,sans-serif}textarea{resize:vertical}
-:focus-visible{outline:3px solid #7c8da8;outline-offset:2px}
-header{background:var(--navy);color:#fff;padding:20px 0 34px}.t{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;margin-bottom:32px}.t strong{font-size:17px}.t div{display:flex;gap:14px;align-items:center;font-size:14px;color:#dfe4ec}.t button{background:var(--n2);border-color:#6d7f9b;min-height:40px;padding:0 14px;font-size:14px}
-#sub,#quedan{color:#dfe4ec;max-width:66ch;margin-top:12px}#quedan{font-size:14px}
-.board{background:#fff;color:var(--ink);border-radius:6px;margin-top:26px;padding:8px 20px 14px}
-.ax,.row{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr) 190px;gap:18px;align-items:center}
-.ax{font-size:13px;color:var(--mid);padding:10px 0 6px}.ax div{display:flex}.ax span{flex:1;text-transform:capitalize;border-left:1px solid var(--line);padding-left:5px}.ax>span{border:0}
-.row{width:100%;min-height:58px;padding:9px 0;background:none;border:0;border-top:1px solid var(--line);border-radius:0;color:var(--ink);text-align:left;font-weight:400}
-.row:hover{background:var(--soft)}.row b{display:block;color:var(--navy);font-size:16px;overflow-wrap:anywhere}.row small{display:block;font-size:13px;color:var(--mid);line-height:1.35}
-.tr{position:relative;height:26px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px var(--m))}.tr i{position:absolute;top:7px;height:12px;right:0;border-radius:6px 0 0 6px}
-.v{display:flex;gap:9px;align-items:center;font-size:14px;font-weight:700;line-height:1.25}.d{flex:none;width:16px;height:16px;border-radius:50%}.cg{background:var(--g)}.cy{background:var(--y)}.cr{background:var(--r)}
-em{font-style:normal;font-size:12px;font-weight:700;background:var(--navy);color:#fff;border-radius:10px;padding:1px 9px;margin-left:8px;white-space:nowrap;vertical-align:2px}
-.det{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;padding:8px 0 26px}.det p+h3{margin-top:16px}.l{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.msg{background:var(--soft);padding:16px 18px;border-radius:5px;margin-top:8px;white-space:pre-line;overflow-wrap:anywhere}
-.key{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--mid);border-top:1px solid var(--line);padding-top:12px}.key span{display:flex;gap:7px;align-items:center}
-section{padding:42px 0 0}.f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}.f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}.ay{font-weight:400;font-size:13px;color:var(--mid);display:block;margin-top:5px}.go{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin-top:18px}.go span{color:var(--mid);font-size:14px;max-width:56ch}
-.er{color:#8f261c;margin-top:12px;font-weight:500}footer{color:var(--mid);font-size:14px;padding:38px 0 50px}footer p{max-width:80ch}
-#puerta{min-height:100vh;min-height:100dvh;background:var(--navy);color:#fff;display:grid;align-items:center;padding:36px 0}#puerta .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:center;width:100%}#puerta p.s{color:#dfe4ec;margin-top:16px;max-width:48ch}#puerta form{background:#fff;color:var(--ink);padding:28px;border-radius:6px}#puerta button{width:100%;margin-top:14px}#cod{text-transform:uppercase;letter-spacing:.06em}#puerta strong{display:block;margin-bottom:26px}
-@media(max-width:820px){.ax{grid-template-columns:minmax(0,1fr)}.ax>span{display:none}.row{grid-template-columns:minmax(0,1fr);gap:7px;padding:13px 0}.det,.f2,#puerta .w{grid-template-columns:minmax(0,1fr);gap:18px}#puerta .w{gap:28px}.board{padding:4px 14px 12px}}
-@media(max-width:560px){.f{grid-template-columns:minmax(0,1fr)}.l .b,.l button,.go button{width:100%}}
+body{margin:0;background:var(--paper);color:var(--ink);color-scheme:light;font:16px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,58px);line-height:1.04}h2{font-size:clamp(26px,3.2vw,34px);line-height:1.12;color:var(--navy)}
+h3{font:600 15px/1.3 var(--sans);color:var(--navy)}
+.w{max-width:1120px;margin:auto;padding:0 max(18px,3.4vw)}
+button,.b{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 20px;border-radius:4px;border:1px solid var(--navy);background:var(--navy);color:#fff;font:600 15px/1.25 var(--sans);cursor:pointer;text-decoration:none;text-align:center;transition:background .15s}
+button:hover,.b:hover{background:var(--n3)}button:disabled{opacity:.5;cursor:default}.o{background:#fff;color:var(--navy)}.o:hover{background:var(--paper)}
+label{display:block;font-size:14px;font-weight:600;color:var(--navy)}
+input,select,textarea{width:100%;min-height:46px;margin-top:7px;padding:10px 12px;border:1px solid #808898;border-radius:4px;background:#fff;color:var(--ink);font:16px/1.45 var(--sans)}textarea{resize:vertical}
+:focus-visible{outline:3px solid #7c93b8;outline-offset:2px}
+/* entrada */
+#puerta{min-height:100vh;min-height:100dvh;background:var(--navy);color:#fff;display:grid;align-items:center;padding:40px 0}
+#puerta .w{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:64px;align-items:center;width:100%}
+.marca{font:600 15px/1 var(--sans);color:#c9d2e1;margin-bottom:34px;letter-spacing:.02em}
+#puerta h1{max-width:15ch}#puerta .s{color:#cfd6e3;margin-top:22px;max-width:46ch;font-size:18px}
+#puerta form{background:#fff;color:var(--ink);padding:32px;border-radius:4px}
+#puerta form button{width:100%;margin-top:16px}#cod{text-transform:uppercase;letter-spacing:.08em;font-size:18px}
+.pie-f{margin-top:16px;font-size:14px;color:var(--mid)}
+.er{color:#8f261c;margin-top:14px;font-weight:500}
+/* cabecera */
+header{background:var(--navy);color:#fff;padding:18px 0 46px}
+.t{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding-bottom:18px;margin-bottom:46px;border-bottom:1px solid #2a4068}
+.t strong{font-size:15px;font-weight:600;letter-spacing:.02em}.t div{display:flex;gap:16px;align-items:center;font-size:14px;color:#cfd6e3}
+.t button{background:transparent;border-color:#5d7194;min-height:38px;padding:0 16px;font-size:14px}.t button:hover{background:var(--n2)}
+header h1{max-width:26ch}
+#sub{color:#d5dbe7;max-width:62ch;margin-top:20px;font-size:18px;line-height:1.55}
+#quedan{color:#b4bfd2;font-size:14px;max-width:70ch;margin-top:14px}
+.res{margin-top:34px;max-width:640px}
+.seg{display:flex;gap:4px;height:10px}.seg i{border-radius:2px}
+.lg{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px;font-size:15px;color:#e6eaf1}.lg li{display:flex;gap:9px;align-items:center}.lg b{font-weight:700}
+.d{flex:none;width:12px;height:12px;border-radius:50%;display:inline-block}.cg{background:var(--g)}.cy{background:var(--y)}.cr{background:var(--r)}
+/* tablero */
+main{padding-bottom:20px}
+section.bl{padding:52px 0 0}section.bl>h2{margin-bottom:8px}.cap{color:var(--mid);max-width:66ch;margin-bottom:22px}
+.board{background:#fff;border:1px solid var(--line);border-radius:4px;padding:6px 26px 8px}
+.ax,.row{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) 200px;gap:26px;align-items:center}
+.ax{font-size:13px;color:var(--mid);padding:14px 0 8px}.ax div{display:flex}.ax span{flex:1;text-transform:capitalize;border-left:1px solid var(--line);padding-left:6px}.ax>span{border:0}
+.row{width:calc(100% + 52px);margin:0 -26px;min-height:74px;padding:14px 26px;background:none;border:0;border-top:1px solid var(--line);border-radius:0;color:var(--ink);text-align:left;font-weight:400}
+.row:hover{background:var(--paper)}
+.row .em b{display:block;font:600 19px/1.25 var(--serif);color:var(--navy);overflow-wrap:anywhere}
+.row small{display:block;font-size:14px;color:var(--mid);line-height:1.4;margin-top:2px}.row .em b+small{margin-top:3px}
+.tr{position:relative;height:22px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px var(--m))}.tr i{position:absolute;top:7px;height:8px;right:0;border-radius:4px 0 0 4px}
+.v{display:flex;gap:10px;align-items:center;font-size:15px;font-weight:600;line-height:1.3;color:var(--ink)}
+em{font:600 12px/1 var(--sans);background:var(--navy);color:#fff;border-radius:3px;padding:4px 8px;margin-left:10px;white-space:nowrap;vertical-align:3px}
+.row[aria-expanded=true]{background:var(--paper);box-shadow:inset 3px 0 0 var(--navy)}
+.det{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;padding:26px 26px 30px;margin:0 -26px;background:var(--paper);border-top:1px solid var(--line);box-shadow:inset 3px 0 0 var(--navy)}
+.det h3{margin-top:18px}.det h3:first-child{margin-top:0}.det p{margin-top:4px;color:var(--ink);max-width:56ch}
+.l{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.msg{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);padding:18px 20px;border-radius:3px;margin-top:10px;white-space:pre-line;overflow-wrap:anywhere}
+.rd .l{margin-top:14px}.st{margin-top:20px}
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:13px;color:var(--mid);border-top:1px solid var(--line);padding:16px 0 12px}.key span{display:flex;gap:8px;align-items:center}
+/* headhunters */
+#hh{padding:56px 0 0}#hh .cap{margin-bottom:22px}
+#hhl{background:#fff;border:1px solid var(--line);border-radius:4px}
+#hhl li{display:flex;gap:24px;align-items:center;justify-content:space-between;padding:18px 26px;border-top:1px solid var(--line)}#hhl li:first-child{border-top:0}
+#hhl b{display:block;font:600 18px/1.3 var(--serif);color:var(--navy)}#hhl span{display:block;font-size:15px;color:var(--ink);margin-top:2px;max-width:70ch}#hhl small{display:block;font-size:14px;color:var(--mid);margin-top:2px}
+#hhl .b{flex:none;min-height:42px;padding:8px 16px;font-size:14px}
+.mhc{margin-top:22px}.mhc .msg{max-width:72ch}
+/* formulario */
+section.fo{padding:60px 0 0}.fo form{background:#fff;border:1px solid var(--line);border-radius:4px;padding:28px;margin-top:20px}
+.f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.ay{font-weight:400;font-size:13px;color:var(--mid);display:block;margin-top:6px}
+.go{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:24px}.go span{color:var(--mid);font-size:14px;max-width:58ch}
+footer{color:var(--mid);font-size:14px;padding:44px 0 60px}footer p{max-width:78ch}
+@media(max-width:860px){#puerta .w{grid-template-columns:minmax(0,1fr);gap:34px}#puerta h1{max-width:none}.marca{margin-bottom:22px}
+.ax{grid-template-columns:minmax(0,1fr)}.ax>span{display:none}
+.row{grid-template-columns:minmax(0,1fr);gap:10px;padding:16px;width:calc(100% + 32px);margin:0 -16px}
+.det{grid-template-columns:minmax(0,1fr);gap:26px;margin:0 -16px;padding:22px 16px 26px}
+.board{padding:2px 16px 6px}#hhl li{flex-direction:column;align-items:flex-start;gap:12px;padding:18px 16px}.f2{grid-template-columns:minmax(0,1fr)}.t{margin-bottom:32px}}
+@media(max-width:600px){.f{grid-template-columns:minmax(0,1fr)}.l .b,.l button,.go button,#hhl .b{width:100%}.fo form{padding:20px 16px}#puerta form{padding:24px 20px}section.bl{padding-top:40px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<div id="puerta"><div class="w"><div><strong>HirePilot MX</strong><h1>Las sillas que quedaron vacías antes de que se publiquen</h1><p class="s">Mercado oculto te muestra qué puestos se movieron en tu zona, cuáles siguen libres y a quién dirigirte.</p></div>
-<form id="fe"><label>Tu código de acceso<input id="cod" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="HP-XXXX-XXXX" required></label><button id="be">Entrar</button><p class="er" id="ee" role="alert" hidden></p></form></div></div>
+<div id="puerta"><div class="w"><div><p class="marca">HirePilot MX</p><h1>Las sillas que quedaron vacías antes de que se publiquen</h1><p class="s">Mercado oculto te muestra qué puestos se movieron en tu zona, cuáles siguen libres y a quién dirigirte.</p></div>
+<form id="fe"><label>Tu código de acceso<input id="cod" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="HP-XXXX-XXXX" required></label><button id="be">Entrar</button><p class="er" id="ee" role="alert" hidden></p><p class="pie-f">Tu código te lo entrega Alejandro.</p></form></div></div>
 <div id="app" hidden><header><div class="w"><div class="t"><strong>Mercado oculto · HirePilot MX</strong><div><span id="quien0"></span><button id="sal" type="button">Salir</button></div></div>
-<h1 id="h"></h1><p id="sub"></p><p id="quedan"></p>
-<div class="board" id="board" hidden><div class="ax"><span></span><div id="ax"></div><span></span></div><div id="rows"></div>
-<div class="key"><span><i class="d cg"></i>Vacía y sin vacante publicada</span><span><i class="d cy"></i>Hay vacante, fue interna o se enfría</span><span><i class="d cr"></i>Relevo planeado</span><span>La barra empieza en el mes de la salida</span></div></div></div></header>
-<main class="w"><section><h2>Tu búsqueda</h2>
+<h1 id="h"></h1><p id="sub"></p><div class="res" id="res" hidden></div><p id="quedan"></p></div></header>
+<main class="w"><section class="bl" id="bsec" hidden><h2>Sillas que se movieron</h2><p class="cap">Abre una silla para ver qué significa, a quién dirigirte y el mensaje listo para copiar. La barra empieza en el mes de la salida.</p>
+<div class="board" id="board"><div class="ax"><span></span><div id="ax"></div><span></span></div><div id="rows"></div>
+<div class="key"><span><i class="d cg"></i>Vacía y sin vacante publicada</span><span><i class="d cy"></i>Hay vacante, fue interna o se enfría</span><span><i class="d cr"></i>Relevo planeado</span></div></div></section>
+<section id="hh" hidden><h2>Headhunters de tu zona</h2><p class="cap">Reclutadores y headhunters de firmas externas en <span id="hhz"></span>. Escríbeles con tu puesto y tu mejor resultado para que te tengan presente cuando llegue una búsqueda de tu nivel.</p>
+<ul id="hhl"></ul><div class="mhc"><h3>Mensaje para headhunters</h3><div class="msg" id="mh"></div><div class="l"><button type="button" data-ch>Copiar mensaje</button></div></div></section>
+<section class="fo"><h2>Tu búsqueda</h2>
 <form id="fb"><div class="f"><label>Área<select id="area"></select></label><label>Zona<select id="zona"></select></label><label>Salidas de los últimos<select id="mon"><option value="3">3 meses</option><option value="4" selected>4 meses</option><option value="6">6 meses</option></select></label></div>
 <div class="f2"><label>Puestos que te interesan, uno por línea<textarea id="tit" rows="6"></textarea><span class="ay">Incluye los nombres en español y en inglés. Máximo 14.</span></label><label>Tu puesto y tu mejor resultado<textarea id="who" rows="6" maxlength="500" placeholder="Gerente de Planta. Arranqué tres plantas automotrices."></textarea><span class="ay">Con esto se arma tu mensaje. Primero el puesto, punto, y luego el resultado.</span></label></div>
 <div class="go"><button id="go">Buscar sillas</button><span id="nota"></span></div><p class="er" id="eb" role="alert" hidden></p></form></section>
@@ -68,25 +118,31 @@ async function api(c){let r;try{r=await fetch(URL_,{method:'POST',headers:{'Cont
 const ks=s=>s.empresa+'|'+s.puesto;
 function msg(s){const w=$('who').value.trim().split(/\.\s+/),p=(w[0]||'').replace(/\.$/,'')||'[tu puesto]';let l=w.slice(1).join('. ').trim()||'[Tu mejor resultado].';if(!/[.!?\]]$/.test(l))l+='.';
  return s.tipo==='vacante'?`Hola, [nombre]. Vi la vacante de ${s.puesto} en ${s.empresa} y me interesa.\n\nTe escribo directo porque es justo lo que hago. ${l}\n\n¿Qué es lo más urgente que tendría que resolver quien llegue?`:`Hola, [nombre]. Sigo de cerca lo que hacen en ${s.empresa}.\n\nBusco mi siguiente posición como ${p}. ${l}\n\nSi en los próximos meses vas a necesitar a alguien de ese nivel, me gustaría platicar contigo.`}
+function mh(){const w=$('who').value.trim().split(/\.\s+/),p=(w[0]||'').replace(/\.$/,'')||'[tu puesto]';let l=w.slice(1).join('. ').trim()||'[Tu mejor resultado].';if(!/[.!?\]]$/.test(l))l+='.';return `Hola, [nombre]. Soy ${p}. ${l}\n\nEstoy abierto a platicar sobre posiciones de ese nivel en ${E&&E.busqueda?E.busqueda.zona:'tu zona'}. Si tienes algo en tu radar, con gusto te comparto mi CV.`}
+function res(L){const a=L.filter(o=>!o.x),n={g:0,y:0,r:0};a.forEach(o=>n[o.s.color]++);const t=[['g',n.g,'libres y sin vacante publicada'],['y',n.y,'con vacante, movimiento interno o enfriándose'],['r',n.r,'con relevo planeado']].filter(x=>x[1]);
+ $('res').hidden=!t.length;$('res').innerHTML=t.length?`<div class="seg" role="img" aria-label="${H(t.map(x=>x[1]+' '+x[2]).join(', '))}">${t.map(x=>`<i class="c${x[0]}" style="flex:${x[1]}"></i>`).join('')}</div><ul class="lg">${t.map(x=>`<li><i class="d c${x[0]}"></i><b>${x[1]}</b> ${x[2]}</li>`).join('')}</ul>`:''}
+function hhd(){const h=E.headhunters||[];$('hh').hidden=!h.length;if(!h.length)return;$('hhz').textContent=E.busqueda.zona;$('hhl').innerHTML=h.map(x=>`<li><div><b>${H(x.n)}</b><span>${H(x.t)}</span>${x.c?`<small>${H(x.c)}</small>`:''}</div><a class="b o" target="_blank" rel="noopener" href="${H(x.u)}">Ver perfil en LinkedIn</a></li>`).join('');$('mh').textContent=mh()}
 function draw(){const b=E.busqueda,L=E.sillas.map((s,i)=>({s,i,x:ST[ks(s)]==='Descartada'})).sort((a,c)=>a.x-c.x),g=L.filter(o=>o.s.color==='g'&&!o.x),nv=L.filter(o=>o.s.nueva).length;
- $('quien0').textContent=E.nombre;$('board').hidden=!L.length;
+ $('quien0').textContent=E.nombre;$('bsec').hidden=!L.length;
  $('h').textContent=!b?'¿Dónde buscamos?':!L.length?'No encontramos sillas vacías en esa zona':g.length>1?`Empieza por ${g[0].s.empresa} y ${g[1].s.empresa}`:g.length?`Empieza por ${g[0].s.empresa}`:'Ninguna está caliente, pero hay pistas';
  $('sub').textContent=!b?'Elige tu área y tu zona. Buscamos qué puestos quedaron libres, si ya publicaron la vacante y a quién conviene dirigirte.':L.length?`${L.length===1?'Una silla se movió':L.length+' sillas se movieron'} en ${b.zona}. ${g.length===1?'Una sigue vacía':g.length+' siguen vacías'} y sin vacante publicada que encontráramos.${nv?` ${nv===1?'Hay una nueva':'Hay '+nv+' nuevas'} desde tu revisión anterior.`:''}`:'En tu próxima revisión prueba con más meses, otra zona o más nombres del puesto.';
  $('quedan').textContent=(E.demo?'Ejemplo con empresas inventadas. ':'')+(E.revisada?`Revisado el ${dia(E.revisada)}. ${E.puede?'Ya puedes revisar otra vez.':'Tu próxima revisión se abre el '+dia(E.proxima)+'.'}`:'');
  if(!run){$('go').disabled=!E.puede;$('go').textContent=E.revisada?'Revisar otra vez':'Buscar sillas'}
  $('nota').textContent=E.puede?'Tienes una revisión cada 7 días. Revisa bien tu búsqueda antes de empezar.':`Tu próxima revisión se abre el ${dia(E.proxima)}.`;
+ res(L);hhd();
  if(!L.length){$('rows').innerHTML='';return}
  const mx=Math.min(11,Math.max(3,...L.map(o=>idx(o.s.salida)))),T=mx+1,pos=m=>Math.max(0,Math.min(97,(mx-idx(m)+.5)/T*100));
  $('ax').innerHTML=[...Array(T)].map((_,i)=>`<span>${H(mes(mx-i,{month:'short'}))}</span>`).join('');
- $('rows').innerHTML=L.map(({s,i,x})=>{const on=open===i,c=x?'r':s.color,m=mes(idx(s.salida),{month:'long',year:'numeric'});return`<button class="row" type="button" data-o="${i}" aria-expanded="${on}"><span><b>${H(s.empresa)}${s.nueva?'<em>Nueva</em>':''}</b><small>${H(s.puesto)} · ${H(m)}</small></span><span class="tr" style="--m:${100/T}%" aria-hidden="true"><i class="c${c}" style="left:${pos(s.salida)}%"></i></span><span class="v"><i class="d c${c}"></i>${x?'Descartada':H(s.semaforo)}</span></button>${on?`<div class="det"><div><h3>Qué significa</h3><p>${H(s.lectura)}</p><h3>A quién dirigirte</h3><p>${H(s.dirigirse)}</p><h3>Siguiente paso</h3><p>${H(s.paso)}</p>
-<div class="l"><a class="b o" target="_blank" rel="noopener" href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent('"'+s.empresa+'" "'+s.dirigirse.split(/ o /)[0]+'"')}">Buscar a quien decide</a> ${E.busqueda&&E.busqueda.area!=='Recursos Humanos'?` <a class="b o" target="_blank" rel="noopener" href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent('(headhunter OR reclutador OR "executive search") "'+E.busqueda.zona+'" '+'"'+(E.busqueda.puestos[0]||'')+'"')}">Headhunters de tu zona</a>`:''}</div></div>
-<div>${s.color==='r'?'':`<h3>Tu mensaje</h3><div class="msg" id="m${i}">${H(msg(s))}</div><div class="l"><button type="button" data-c="${i}">Copiar mensaje</button></div>`}<label style="margin-top:16px">Cómo va<select data-st="${i}">${['Sin tocar','Ya escribí','Me contestaron','Entrevista','Descartada'].map(o=>`<option${(ST[ks(s)]||'Sin tocar')===o?' selected':''}>${o}</option>`).join('')}</select></label></div></div>`:''}`}).join('')}
+ $('rows').innerHTML=L.map(({s,i,x})=>{const on=open===i,c=x?'r':s.color,m=mes(idx(s.salida),{month:'long',year:'numeric'});return`<button class="row" type="button" data-o="${i}" aria-expanded="${on}"><span class="em"><b>${H(s.empresa)}${s.nueva?'<em>Nueva</em>':''}</b><small>${H(s.puesto)}</small><small>Salió en ${H(m)}</small></span><span class="tr" style="--m:${100/T}%" aria-hidden="true"><i class="c${c}" style="left:${pos(s.salida)}%"></i></span><span class="v"><i class="d c${c}"></i>${x?'Descartada':H(s.semaforo)}</span></button>${on?`<div class="det"><div class="ld"><h3>Qué significa</h3><p>${H(s.lectura)}</p><h3>A quién dirigirte</h3><p>${H(s.dirigirse)}</p><h3>Siguiente paso</h3><p>${H(s.paso)}</p>
+<div class="l"><a class="b o" target="_blank" rel="noopener" href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent('"'+s.empresa+'" "'+s.dirigirse.split(/ o /)[0]+'"')}">Buscar a quien decide</a></div></div>
+<div class="rd">${s.color==='r'?'':`<h3>Tu mensaje</h3><div class="msg" id="m${i}">${H(msg(s))}</div><div class="l"><button type="button" data-c="${i}">Copiar mensaje</button></div>`}<label class="st">Cómo va<select data-st="${i}">${['Sin tocar','Ya escribí','Me contestaron','Entrevista','Descartada'].map(o=>`<option${(ST[ks(s)]||'Sin tocar')===o?' selected':''}>${o}</option>`).join('')}</select></label></div></div>`:''}`}).join('')}
 const op=(a)=>a.map(x=>`<option>${H(x)}</option>`).join('');$('area').innerHTML=op(Object.keys(AREA));$('zona').innerHTML=op(ZONA);$('tit').value=AREA['Recursos Humanos'].join('\n');
 function abrir(d){E=d;open=-1;try{ST=JSON.parse(mem.get('mo-st-'+cod))||{}}catch(e){ST={}}const b=d.busqueda;if(b){$('area').value=b.area;$('zona').value=b.zona;$('mon').value=b.meses;$('tit').value=b.puestos.join('\n');$('who').value=b.quien}$('puerta').hidden=true;$('app').hidden=false;draw()}
 function cerrar(t){mem.set('mo-codigo',null);cod='';E=null;$('app').hidden=true;$('puerta').hidden=false;$('cod').value='';$('tit').value=AREA['Recursos Humanos'].join('\n');$('area').value='Recursos Humanos';$('who').value='';fallo('ee',t)}
 async function entrar(c){cod=c.toUpperCase().replace(/\s/g,'');$('be').disabled=true;$('be').textContent='Entrando…';fallo('ee');try{abrir(await api({accion:'entrar'}));mem.set('mo-codigo',cod)}catch(e){if(e.s===401)mem.set('mo-codigo',null);fallo('ee',e.message)}$('be').disabled=false;$('be').textContent='Entrar'}
 $('fe').addEventListener('submit',e=>{e.preventDefault();entrar($('cod').value)});$('sal').addEventListener('click',()=>cerrar());
-$('area').addEventListener('change',()=>{$('tit').value=AREA[$('area').value].join('\n')});$('who').addEventListener('input',()=>{if(E&&open>=0){const m=$('m'+open);if(m)m.textContent=msg(E.sillas[open])}});
+$('area').addEventListener('change',()=>{$('tit').value=AREA[$('area').value].join('\n')});$('who').addEventListener('input',()=>{if(!E)return;if(open>=0){const m=$('m'+open);if(m)m.textContent=msg(E.sillas[open])}if(!$('hh').hidden)$('mh').textContent=mh()});
+$('hh').addEventListener('click',e=>{if(e.target.dataset.ch===undefined)return;const b=e.target,no=()=>b.textContent='Selecciónalo y cópialo';try{navigator.clipboard.writeText(mh()).then(()=>b.textContent='Copiado',no)}catch(x){no()}});
 $('fb').addEventListener('submit',async e=>{e.preventDefault();if(run)return;fallo('eb');run=true;$('go').disabled=true;$('go').textContent='Buscando…';$('nota').textContent='Puede tardar hasta un minuto. No cierres la página.';
  try{const d=await api({accion:'revisar',busqueda:{area:$('area').value,zona:$('zona').value,meses:+$('mon').value,puestos:$('tit').value.split('\n').map(s=>s.trim()).filter(Boolean),quien:$('who').value}});run=false;abrir(d);scrollTo({top:0,behavior:'smooth'})}
  catch(x){run=false;if(x.s===401)return cerrar(x.message);draw();fallo('eb',x.message)}});
