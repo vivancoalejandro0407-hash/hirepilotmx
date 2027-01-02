@@ -541,7 +541,20 @@ footer details p{color:#8e99a9;font-size:12.5px;margin-top:8px;max-width:820px}
 @media(max-width:700px){.res i{display:none}.res .wrap{flex-direction:column;gap:4px;font-size:13px}}
 .mko .mks{color:#c8d0dc;font-size:18px;line-height:1.55;max-width:520px;margin:0 0 22px}
 .pk .more{display:none}
-@media(max-width:900px){.pk .more{display:block;width:100%;margin:6px 0 14px;padding:12px 16px;background:#fff;border:1px solid var(--navy);color:var(--navy);font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;text-align:center}.pk:not(.open) .res,.pk:not(.open) .solo,.pk:not(.open) .dl{display:none}}
+@media(max-width:900px){.pk .more{display:block;width:100%;margin:6px 0 14px;padding:12px 16px;background:#fff;border:1px solid var(--navy);color:var(--navy);font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;text-align:center}.pk:not(.open) .solo,.pk:not(.open) .dl{display:none}}
+.mkmore{display:none}
+@media(max-width:900px){
+.pk:not(.open) .res li span{display:none}
+.pk:not(.open) .res{margin-bottom:8px}
+.mkmore{display:block;width:100%;margin:4px 0 6px;padding:13px 16px;background:transparent;border:1px solid var(--gold);color:var(--gold);font:inherit;font-size:15px;font-weight:600;cursor:pointer;text-align:center}
+.mko:not(.open) .mkc,.mko:not(.open) .mkn{display:none}
+.msteps .ms p{display:none}
+.msteps .ms.open p{display:block}
+.msteps .ms h3{cursor:pointer}
+.msteps .ms h3::after{content:" +";color:var(--gold);font-weight:700}
+.msteps .ms.open h3::after{content:" −"}
+}
+@media(max-width:600px){.hp{max-width:310px}}
 </style>
 </head>
 <body>
@@ -657,6 +670,7 @@ footer details p{color:#8e99a9;font-size:12.5px;margin-top:8px;max-width:820px}
     <p class="mks">Durante 60 días te decimos qué puestos se están liberando en tu zona, a quién escribirle y qué decirle.</p>
     <p class="mkf"><span>Selección Inversa® te dice cómo te lee el mercado.</span> <b>Mercado oculto te dice a dónde apuntar.</b></p>
   </div>
+  <button type="button" class="mkmore" aria-expanded="false">Ver ejemplo de lo que recibes ↓</button>
   <div class="mkc" role="img" aria-label="Ejemplo de un resultado de Mercado oculto con datos inventados">
     <div class="mkh"><b>Así se ve lo que recibes</b><span>Ejemplo con datos inventados</span></div>
     <div class="mkr"><small>El puesto</small><b>Gerente de Planta</b><span>Manufacturas del Valle · Jalisco · salió en diciembre</span></div>
@@ -677,18 +691,18 @@ footer details p{color:#8e99a9;font-size:12.5px;margin-top:8px;max-width:820px}
     <div class="pk hi rv" id="pk1"><span class="tag">Gerencia y jefatura de área</span><h3>Sesión Élite</h3><div class="who">Para gerentes, jefes y gerentes senior</div>
       <p class="out">Que te lean al nivel que ya tienes, y que sepas a dónde dirigirte.</p>
       <div class="llev"><small>Te llevas, en 24 a 48 horas</small><div class="l2"><div><b>CV Ejecutivo</b><span>Para headhunters y directores</span></div><div><b>CV ATS</b><span>Para postularte en línea</span></div></div><p>Y los textos de <b>tu LinkedIn</b>, listos para pegar.</p></div>
-      <button type="button" class="more" aria-expanded="false">Ver todo lo que incluye ↓</button>
       <ol class="res"><li><i>1</i><div><b>Sesión 1:1 conmigo</b><span>Definimos a qué nivel vas y cómo te presentas.</span></div></li><li class="mk"><i>2</i><div><b>Mercado oculto</b><span>Qué puestos se acaban de liberar en tu zona, a quién escribirle y el mensaje.</span></div></li><li><i>3</i><div><b>60 días juntos</b><span>Tus dudas resueltas por WhatsApp mientras buscas.</span></div></li></ol>
       <details class="dl"><summary>También incluye</summary><ul><li>Plan de reposicionamiento</li><li>Mapa de empresas (20–25)</li><li>One Page</li><li>Guías de entrevista e imagen ejecutiva</li><li>Plan de acción de 45 días</li><li>Reportes: antes/después, ATS y laboral legal</li></ul></details>
+      <button type="button" class="more" aria-expanded="false">Ver todo lo que incluye ↓</button>
       <div class="amt">$3,999 <small>MXN · pago único</small></div><div class="fin">También con tarjeta a 3 meses sin intereses (Clip).</div>
       <a class="btn btn-gold" href="https://wa.me/523320658076?text=Hola%20Alejandro%2C%20me%20interesa%20la%20Sesi%C3%B3n%20%C3%89lite." target="_blank" rel="noopener">Quiero mi sesión →</a></div>
     <div class="pk rv d1" id="pk2"><span class="tag" style="background:var(--navy);color:#fff">Dirección de área o sedes</span><h3>Élite Directiva</h3><div class="who">Para directores de área o de varias sedes</div>
       <p class="out">Que te lean como director, y que lleves tu búsqueda como llevas un proyecto.</p>
       <div class="llev"><small>Te llevas, en 24 a 48 horas</small><div class="l2"><div><b>CV Ejecutivo</b><span>Para headhunters y directores</span></div><div><b>CV ATS</b><span>Para postularte en línea</span></div></div><p>Y los textos de <b>tu LinkedIn</b>, listos para pegar.</p></div>
-      <button type="button" class="more" aria-expanded="false">Ver todo lo que incluye ↓</button>
       <ol class="res"><li><i>1</i><div><b>Sesión 1:1 conmigo</b><span>Definimos tu alcance y tu propuesta como director.</span></div></li><li class="mk"><i>2</i><div><b>Mercado oculto</b><span>Qué puestos se acaban de liberar en tu zona, a quién escribirle y el mensaje.</span></div></li><li><i>3</i><div><b>60 días juntos</b><span>Tus dudas resueltas por WhatsApp mientras buscas.</span></div></li></ol>
       <div class="solo"><small>Solo en Élite Directiva</small><p><b>Centro de Mando:</b> tu plan, empresas y contactos en un tablero.</p><p><b>Mapa de empresas ampliado</b> y <b>Plan ejecutivo</b>, a nivel dirección.</p></div>
       <details class="dl"><summary>También incluye</summary><ul><li>One Page</li><li>Guías de entrevista e imagen ejecutiva</li><li>Plan de acción de 45 días</li><li>Reportes: antes/después, ATS y laboral legal</li></ul></details>
+      <button type="button" class="more" aria-expanded="false">Ver todo lo que incluye ↓</button>
       <div class="amt">$5,999 <small>MXN · pago único</small></div><div class="fin">También con tarjeta a 3 meses sin intereses (Clip).</div>
       <a class="btn btn-navy" href="https://wa.me/523320658076?text=Hola%20Alejandro%2C%20me%20interesa%20la%20%C3%89lite%20Directiva." target="_blank" rel="noopener">Quiero mi sesión →</a></div>
   </div>
@@ -888,6 +902,7 @@ function stopLoad(){if(ldT){clearInterval(ldT);ldT=null}$('pb').style.width='100
 function sl(d){var r=$('rail');r.scrollBy({left:d*(r.firstElementChild.offsetWidth+22),behavior:'smooth'})}
 
 document.addEventListener('click',function(e){var m=e.target.closest&&e.target.closest('.pk .more');if(!m)return;var pk=m.closest('.pk'),o=pk.classList.toggle('open');m.setAttribute('aria-expanded',o);m.textContent=o?'Ver menos ↑':'Ver todo lo que incluye ↓'});
+document.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;var m=t.closest('.mkmore');if(m){var s=m.closest('.mko'),o=s.classList.toggle('open');m.setAttribute('aria-expanded',o);m.textContent=o?'Ocultar ejemplo ↑':'Ver ejemplo de lo que recibes ↓';return}var st=t.closest('.msteps .ms');if(st&&window.innerWidth<=900)st.classList.toggle('open')});
 </script>
 </body>
 </html>
