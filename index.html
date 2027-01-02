@@ -227,6 +227,16 @@ footer{background:var(--navy3);color:#8e99a9;font-size:13px;padding:36px 0 90px}
 footer details{padding:10px 0}
 footer summary{color:#aab4c3;cursor:pointer}
 footer details p{color:#8e99a9;font-size:12.5px;margin-top:8px;max-width:820px}
+footer .fw{display:flex;justify-content:space-between;align-items:flex-start;gap:40px}
+footer .fl{flex:1;min-width:0}
+.fbook{display:flex;align-items:center;gap:18px;flex:0 0 auto;max-width:400px;text-decoration:none;color:inherit}
+.fbook img{width:96px;height:auto;border-radius:3px;box-shadow:0 8px 22px rgba(0,0,0,.5);flex:0 0 auto}
+.fbt{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.fbt small{color:#aab4c3;font-size:12.5px}
+.fbt b{color:#fff;font-weight:600;font-size:15px;line-height:1.35;max-width:190px}
+.fbb{display:inline-block;margin-top:4px;padding:9px 16px;border:1px solid #c9a24b;border-radius:8px;color:#c9a24b;font-weight:600;font-size:13.5px;transition:background .2s,color .2s}
+.fbook:hover .fbb,.fbook:focus-visible .fbb{background:#c9a24b;color:#0a1320}
+@media(max-width:800px){footer .fw{flex-direction:column;gap:22px}footer .fw .fbook{max-width:none}}
 /* sticky bar */
 .sb{position:fixed;left:0;right:0;bottom:0;z-index:35;background:rgba(10,19,32,.97);border-top:1px solid rgba(201,162,75,.4);transform:translateY(110%);transition:transform .4s}
 .sb.show{transform:none}
@@ -733,10 +743,15 @@ footer details p{color:#8e99a9;font-size:12.5px;margin-top:8px;max-width:820px}
   <a class="btn btn-gold" href="https://wa.me/523320658076?text=Hola%20Alejandro%2C%20quiero%20reposicionar%20mi%20perfil." target="_blank" rel="noopener">Escribir a Alejandro →</a>
 </div></section>
 
-<footer><div class="wrap">
+<footer><div class="wrap fw"><div class="fl">
   <img class="flogo" src="/img/logo-hirepilot.png" alt="HirePilot MX" width="84" height="84">
   <div>HirePilot MX® · Guadalajara, México · © 2026 Alejandro Vivanco Godínez</div>
   <details><summary>Aviso de privacidad</summary><p>Responsable: Alejandro Vivanco Godínez (HirePilot MX), Guadalajara, Jalisco. Datos que recabamos: tu CV (solo si lo subes al diagnóstico) tu número de WhatsApp (para darte el diagnóstico y contactarte) y, si decides dejarlo, tu correo electrónico (para contactarte y, solo si lo marcas, enviarte el newsletter Selección Inversa®). Finalidad: generar tu diagnóstico preliminar y contactarte sobre el servicio. Tu CV se procesa mediante un proveedor de inteligencia artificial para generar el análisis y esta página no lo almacena. Tu número y tu correo se registran en un formulario alojado en Netlify. No vendemos tus datos. Para ejercer tus derechos de acceso, rectificación, cancelación u oposición, escribe por WhatsApp al +52 33 2065 8076.</p></details>
+  </div>
+  <a class="fbook" href="https://go.hotmart.com/E109206342X" target="_blank" rel="noopener" onclick="try{ev('click_libro')}catch(e){}">
+    <img src="/img/libro-portada.jpg" alt="Portada del libro Tienes la experiencia. ¿Por qué no te llaman?" width="96" height="144" loading="lazy">
+    <span class="fbt"><small>Mi libro</small><b>Tienes la experiencia. ¿Por qué no te llaman?</b><span class="fbb">Conocer el libro</span></span>
+  </a>
 </div></footer>
 
 <div class="sb" id="sb"><div class="wrap"><span id="sbt">¿Tu perfil comunica tu nivel? Descúbrelo gratis.</span><a class="btn btn-gold" id="sba" href="#diagnostico">Diagnóstico gratis →</a></div></div>
