@@ -593,29 +593,18 @@ footer details p{color:#8e99a9;font-size:12.5px;margin-top:8px;max-width:820px}
   </div>
 </div></section>
 
-<section class="gap"><div class="wrap">
-  <div class="eyebrow rv">El problema</div>
-  <h2 class="rv">Lo que tú sabes de ti no es lo que alcanza a leer quien filtra.</h2>
+
+
+<section class="metodo" id="metodo"><div class="wrap">
+  <div class="eyebrow rv">Mi método</div>
+  <h2 class="rv">Selección Inversa®: te evalúo como quien decide descartarte.</h2>
+  <p class="lead rv">Quien filtra perfiles busca razones para decir no. Si las encuentro yo primero, tú puedes resolverlas antes de que te cuesten una entrevista.</p>
   <div class="vs rv">
     <div class="vs-a"><small>Lo que hiciste</small><b>Dirigí 4 plantas, reduje costos 18% y negocié con el sindicato…</b></div>
     <div class="vs-arrow">→</div>
     <div class="vs-b"><small>Lo que se lee en 30 segundos</small><b>“Responsable de recursos humanos. Funciones: nómina, reclutamiento, capacitación.”</b></div>
   </div>
   <p class="vs-note">Ejemplo ilustrativo. Cuando el CV lista funciones y no resultados, tu nivel desaparece.</p>
-  <p class="pq rv"><b>¿Cuál te pasa a ti?</b> Toca uno y mira qué lee quien filtra.</p>
-  <div class="chips rv" role="tablist" id="ptabs">
-    <button type="button" role="tab" class="pt on" data-i="0">Te llaman, pero no avanzas en la entrevista</button>
-    <button type="button" role="tab" class="pt" data-i="1">Funciones, no resultados</button>
-    <button type="button" role="tab" class="pt" data-i="2">El nivel no se ve</button>
-    <button type="button" role="tab" class="pt" data-i="3">Sin propuesta de valor clara</button>
-  </div>
-  <div class="ppanel rv" id="ppanel" role="tabpanel" aria-live="polite"></div>
-</div></section>
-
-<section class="metodo" id="metodo"><div class="wrap">
-  <div class="eyebrow rv">Mi método</div>
-  <h2 class="rv">Selección Inversa®: te evalúo como quien decide descartarte.</h2>
-  <p class="lead rv">Quien filtra perfiles busca razones para decir no. Si las encuentro yo primero, tú puedes resolverlas antes de que te cuesten una entrevista.</p>
   <div class="msteps">
     <div class="ms rv"><i>1</i><h3>Leo tu trayectoria desde el otro lado</h3><p>La reviso como lo hace Recursos Humanos o un headhunter: rápido, con criterio y buscando por qué no.</p></div>
     <div class="ms rv d1"><i>2</i><h3>Te digo por qué te descartarían</h3><p>Lo que se ve en tu perfil, por qué te cuesta y qué nivel está leyendo el mercado. Sin rodeos, con tu historia real.</p></div>
@@ -638,7 +627,7 @@ footer details p{color:#8e99a9;font-size:12.5px;margin-top:8px;max-width:820px}
   <div class="steps">
     <div class="st main rv"><i>1</i><h3>Sesión 1:1 en vivo</h3><p>Por videollamada, en el día y la hora que acordemos. Definimos cómo te lee el mercado, a qué nivel te presentas, con qué pruebas y hacia dónde vas.</p></div>
     <div class="st rv d1"><i>2</i><h3>Documentos en 24–48 h</h3><p>Construidos a partir de tu sesión, con tu historia real. Sin plantillas.</p></div>
-    <div class="st rv d2"><i>3</i><h3>60 días de seguimiento</h3><p>Seguimos trabajando juntos por WhatsApp: resolvemos tus dudas mientras aplicas.</p></div>
+    <div class="st rv d2"><i>3</i><h3>60 días de seguimiento y Mercado oculto</h3><p>Seguimos por WhatsApp mientras aplicas. Y recibes Mercado oculto: los puestos que se liberan en tu zona, a quién escribirle y el mensaje.</p></div>
   </div>
   
   
@@ -646,9 +635,9 @@ footer details p{color:#8e99a9;font-size:12.5px;margin-top:8px;max-width:820px}
 
 <section class="mko" id="mercado-oculto"><div class="wrap mkg">
   <div>
-    <div class="eyebrow">Mercado oculto · Incluido en tu sesión</div>
+    <div class="eyebrow">Mercado oculto · Paso 3 de tu sesión</div>
     <h2>No es un curso para aprender a buscar vacantes ocultas.</h2>
-    <p class="mkl">Es una herramienta que te entrega los puestos que se acaban de liberar en tu zona, a quién escribirle y el mensaje.</p>
+    
     <p class="mkf"><span>Selección Inversa® te dice cómo te lee el mercado.</span> <b>Mercado oculto te dice a dónde apuntar.</b></p>
   </div>
   <div class="mkc" role="img" aria-label="Ejemplo de un resultado de Mercado oculto con datos inventados">
@@ -827,7 +816,7 @@ function stopLoad(){if(ldT){clearInterval(ldT);ldT=null}$('pb').style.width='100
    ['Un gerente con diez años se lee como coordinador, o un director como gerente.','El filtro te ubica en un rango menor, y los puestos y ofertas que te llegan son de ese rango.','Definimos a qué nivel te presentas y cómo se nota en cada línea.'],
    ['No queda claro quién eres para el mercado ni para qué puesto.','Te leen “para todo” y terminan sin llamarte, porque nadie sabe dónde ponerte.','Definimos quién eres para el mercado y para qué posiciones vas.']
   ];
-  var tabs=document.querySelectorAll('#ptabs .pt'),pn=document.getElementById('ppanel');
+  var tabs=document.querySelectorAll('#ptabs .pt'),pn=document.getElementById('ppanel');if(!pn)return;
   function show(i){
     tabs.forEach(function(b,k){b.classList.toggle('on',k==i);b.setAttribute('aria-selected',k==i)});
     var d=D[i];pn.innerHTML='';pn.classList.remove('fx');void pn.offsetWidth;pn.classList.add('fx');
