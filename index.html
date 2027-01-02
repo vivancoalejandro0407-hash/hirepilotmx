@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GFT124VDP3"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-GFT124VDP3');
+function ev(n,p){try{gtag('event',n,p||{})}catch(e){}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a)ev('click_whatsapp',{ubicacion:(a.closest('section,header,footer')||{}).id||(a.closest('section,header,footer')||{}).className||'pagina'})});
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HirePilot MX — Reposicionamiento ejecutivo para gerentes y directores en México</title>
@@ -781,9 +788,10 @@ function startAnalyze(e){
   e.preventDefault();
   if($('go').disabled)return false;
   var f=$('lf');if(!f.reportValidity())return false;
-  analyze();return false;
+  ev('diagnostico_iniciado');analyze();return false;
 }
 function sendLead(){
+  ev('lead_diagnostico');
   try{
     var f=$('lf');
     fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).catch(function(){});
